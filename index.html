@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каштан и Зерно - обжарка и кофейня в Санкт-Петербурге</title>
+<meta name="description" content="Кофейня и мини-обжарка на Петроградской стороне. Свежий кофе, выпечка и завтраки каждый день.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1f3a34;--forest-2:#2d5248;--mint:#e8f0e6;--paper:#f6f8f3;--sun:#e3a72f;--ink:#17231f;
+--bs-body-font-family:'Nunito Sans',system-ui,sans-serif;--bs-body-color:var(--ink);--bs-body-bg:var(--paper)}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+h1,h2,h3,h4,.brand{font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:-.01em}
+.navbar{background:var(--forest);transition:box-shadow .2s}
+.navbar .nav-link{color:#d8e6dc;font-weight:600}
+.navbar .nav-link:hover,.navbar .nav-link:focus{color:var(--sun)}
+.brand{color:#fff;font-size:1.35rem;text-decoration:none}
+.btn-sun{--bs-btn-bg:var(--sun);--bs-btn-border-color:var(--sun);--bs-btn-color:#2a1d00;--bs-btn-hover-bg:#f0b840;--bs-btn-hover-border-color:#f0b840;--bs-btn-hover-color:#2a1d00;--bs-btn-active-bg:#c98f1d;--bs-btn-active-border-color:#c98f1d;font-weight:700}
+.btn-forest{--bs-btn-bg:var(--forest);--bs-btn-border-color:var(--forest);--bs-btn-color:#fff;--bs-btn-hover-bg:var(--forest-2);--bs-btn-hover-border-color:var(--forest-2);--bs-btn-hover-color:#fff;--bs-btn-active-bg:#142722;--bs-btn-active-border-color:#142722;--bs-btn-active-color:#fff}
+.hero{background:linear-gradient(160deg,var(--forest) 0%,#274a41 100%);color:#fff;padding:4.5rem 0 3.5rem;overflow:hidden}
+.hero h1{font-size:clamp(2.2rem,6vw,3.9rem);line-height:1.08}
+.hero p.lead{color:#cfe0d4;max-width:34rem}
+.hero-facts{color:#b7cfbf;font-size:.95rem}
+.section{padding:4rem 0}
+.section-mint{background:var(--mint)}
+.section h2{font-size:clamp(1.7rem,4vw,2.5rem)}
+.nav-pills .nav-link{color:var(--forest);font-weight:700;border-radius:2rem}
+.nav-pills .nav-link.active{background:var(--forest);color:#fff}
+.menu-item{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:1rem 0;border-bottom:1px dashed #b9c9bd}
+.menu-item h3{font-size:1.1rem;margin:0}
+.menu-item small{color:#55655d}
+.price{font-weight:700;color:var(--forest);white-space:nowrap}
+.step{border-left:4px solid var(--sun);padding:.25rem 0 .25rem 1rem}
+.card-pl{border:0;border-radius:.4rem;background:#fff;box-shadow:0 1px 0 #cfdccf;transition:transform .2s}
+.card-pl:hover{transform:translateY(-3px)}
+.quote{max-width:42rem;margin:auto;text-align:center;font-family:'Fraunces',serif;font-size:1.25rem;line-height:1.5}
+.carousel-control-prev-icon,.carousel-control-next-icon{filter:invert(1) brightness(.3)}
+.carousel-indicators [data-bs-target]{background-color:var(--forest)}
+footer{background:#13261f;color:#a9c0b2}
+footer a{color:#d8e6dc;text-decoration:none}
+footer a:hover{color:var(--sun)}
+.toast-zone{position:fixed;top:84px;right:1rem;left:1rem;max-width:26rem;margin-left:auto;z-index:2000}
+.form-control:focus,.form-select:focus{border-color:var(--forest-2);box-shadow:0 0 0 .2rem rgba(45,82,72,.2)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card-pl{transition:none}}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+ <div class="container">
+  <a class="brand" href="#top">Каштан и Зерно</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню">
+   <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="nav">
+   <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+    <li class="nav-item"><a class="nav-link" href="#menu">Меню</a></li>
+    <li class="nav-item"><a class="nav-link" href="#roastery">Обжарка</a></li>
+    <li class="nav-item"><a class="nav-link" href="#reviews">Отзывы</a></li>
+    <li class="nav-item"><a class="nav-link" href="#faq">Вопросы</a></li>
+    <li class="nav-item"><a class="btn btn-sun ms-lg-2 mt-2 mt-lg-0" href="#booking">Забронировать стол</a></li>
+   </ul>
+  </div>
+ </div>
+</nav>
+
+<header class="hero" id="top">
+ <div class="container pt-4">
+  <div class="row align-items-center g-5">
+   <div class="col-lg-7">
+    <h1>Кофе, который обжарен в соседней комнате</h1>
+    <p class="lead mt-3">Мы обжариваем зерно небольшими партиями прямо в кофейне на Петроградской стороне. Приходите на утренний флэт уайт, останьтесь на завтрак.</p>
+    <div class="d-flex flex-wrap gap-2 mt-4">
+     <a class="btn btn-sun btn-lg" href="#menu">Смотреть меню</a>
+     <a class="btn btn-outline-light btn-lg" href="#booking">Забронировать стол</a>
+    </div>
+    <p class="hero-facts mt-4 mb-0">Ежедневно с 8:00 до 22:00. Большая Пушкарская, 28.</p>
+   </div>
+   <div class="col-lg-5">
+    <svg viewBox="0 0 400 360" class="w-100" role="img" aria-label="Иллюстрация: чашка кофе с паром на блюдце и зёрна вокруг">
+     <circle cx="200" cy="190" r="150" fill="#2d5248"/>
+     <circle cx="200" cy="190" r="110" fill="#366257"/>
+     <path d="M150 70c-20 25 20 40 0 65M200 55c-22 28 22 45 0 75M250 70c-20 25 20 40 0 65" fill="none" stroke="#e8f0e6" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+     <ellipse cx="200" cy="285" rx="130" ry="22" fill="#e8f0e6"/>
+     <path d="M110 160h180v50c0 52-36 80-90 80s-90-28-90-80z" fill="#f6f8f3"/>
+     <path d="M290 175c42-4 46 52 0 56" fill="none" stroke="#f6f8f3" stroke-width="16" stroke-linecap="round"/>
+     <ellipse cx="200" cy="160" rx="90" ry="14" fill="#7a4a2a"/>
+     <path d="M170 160q30-12 60 0q-30 8-60 0" fill="#e3a72f"/>
+     <g fill="#6b3f22"><ellipse cx="62" cy="290" rx="14" ry="9" transform="rotate(-30 62 290)"/><ellipse cx="338" cy="300" rx="14" ry="9" transform="rotate(25 338 300)"/><ellipse cx="320" cy="90" rx="12" ry="8" transform="rotate(-50 320 90)"/><ellipse cx="78" cy="110" rx="12" ry="8" transform="rotate(40 78 110)"/></g>
+    </svg>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="section" id="menu">
+ <div class="container">
+  <div class="row mb-4"><div class="col-lg-7">
+   <h2>Что мы готовим сегодня</h2>
+   <p class="text-secondary">Выберите позицию и нажмите «Заказать» - соберём заказ на стойке к вашему приходу.</p>
+  </div></div>
+  <ul class="nav nav-pills mb-3 gap-2" id="menuTabs" role="tablist"></ul>
+  <div class="tab-content" id="menuPanes"></div>
+ </div>
+</section>
+
+<section class="section section-mint" id="roastery">
+ <div class="container">
+  <div class="row g-5 align-items-center">
+   <div class="col-lg-5">
+    <svg viewBox="0 0 420 320" class="w-100" role="img" aria-label="Схема: три этапа пути зерна от мешка до чашки">
+     <rect width="420" height="320" rx="10" fill="#1f3a34"/>
+     <rect x="30" y="180" width="90" height="110" rx="8" fill="#c8a46a"/><path d="M50 180q25-40 50 0" fill="#b08d55"/>
+     <circle cx="210" cy="200" r="58" fill="#2d5248" stroke="#e3a72f" stroke-width="6"/><path d="M180 200h60M210 170v60" stroke="#e3a72f" stroke-width="6"/>
+     <path d="M310 190h80l-10 100h-60z" fill="#f6f8f3"/><path d="M390 205c24 0 24 40 0 40" fill="none" stroke="#f6f8f3" stroke-width="8"/>
+     <path d="M130 235h20M270 235h20" stroke="#e8f0e6" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 10"/>
+     <text x="75" y="60" fill="#e8f0e6" font-size="18" text-anchor="middle" font-family="sans-serif">Зерно</text>
+     <text x="210" y="60" fill="#e8f0e6" font-size="18" text-anchor="middle" font-family="sans-serif">Обжарка</text>
+     <text x="350" y="60" fill="#e8f0e6" font-size="18" text-anchor="middle" font-family="sans-serif">Чашка</text>
+    </svg>
+   </div>
+   <div class="col-lg-7">
+    <h2>Своя обжарка с 2019 года</h2>
+    <p>Мы работаем напрямую с кооперативами в Эфиопии, Колумбии и Кении. Каждая партия проходит пробную обжарку, и только потом попадает в меню.</p>
+    <div class="row g-4 mt-1">
+     <div class="col-sm-6"><div class="step"><h3 class="h5">Свежесть</h3><p class="mb-0 text-secondary">Пакеты зерна на витрине обжарены не больше 14 дней назад. Дата указана на каждой упаковке.</p></div></div>
+     <div class="col-sm-6"><div class="step"><h3 class="h5">Прозрачность</h3><p class="mb-0 text-secondary">Мы знаем ферму, высоту, обработку и урожай каждого лота и расскажем о них.</p></div></div>
+     <div class="col-sm-6"><div class="step"><h3 class="h5">Дегустации</h3><p class="mb-0 text-secondary">Каждую субботу в 12:00 - каппинг на шесть чашек за 600 рублей.</p></div></div>
+     <div class="col-sm-6"><div class="step"><h3 class="h5">Подписка</h3><p class="mb-0 text-secondary">Пакет 250 г раз в две недели, от 1 150 рублей, доставка по городу бесплатно.</p></div></div>
+    </div>
+    <button class="btn btn-forest mt-4" type="button" data-bs-toggle="modal" data-bs-target="#cuppingModal">Записаться на каппинг</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="reviews">
+ <div class="container">
+  <h2 class="text-center mb-4">Что говорят гости</h2>
+  <div id="revCarousel" class="carousel slide pb-5" data-bs-ride="carousel" data-bs-interval="7000">
+   <div class="carousel-indicators mb-0">
+    <button type="button" data-bs-target="#revCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Отзыв 1"></button>
+    <button type="button" data-bs-target="#revCarousel" data-bs-slide-to="1" aria-label="Отзыв 2"></button>
+    <button type="button" data-bs-target="#revCarousel" data-bs-slide-to="2" aria-label="Отзыв 3"></button>
+   </div>
+   <div class="carousel-inner">
+    <div class="carousel-item active"><div class="quote px-4 px-md-5"><p>Лучший фильтр-кофе на Петроградке. Бариста сразу объяснил, чем отличается эфиопский лот от колумбийского, и подобрал под мой вкус.</p><p class="fs-6 text-secondary" style="font-family:'Nunito Sans'">Анна Лебедева, постоянный гость</p></div></div>
+    <div class="carousel-item"><div class="quote px-4 px-md-5"><p>Прихожу работать по утрам: тихо, есть розетки, а круассан с миндалём тёплый всегда. Беру зерно домой каждые две недели.</p><p class="fs-6 text-secondary" style="font-family:'Nunito Sans'">Игорь Савин, дизайнер</p></div></div>
+    <div class="carousel-item"><div class="quote px-4 px-md-5"><p>Устроили здесь день рождения на десять человек. Забронировали стол за два дня, всё подготовили вовремя, никакой суеты.</p><p class="fs-6 text-secondary" style="font-family:'Nunito Sans'">Мария Крылова</p></div></div>
+   </div>
+   <button class="carousel-control-prev" type="button" data-bs-target="#revCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Предыдущий отзыв</span></button>
+   <button class="carousel-control-next" type="button" data-bs-target="#revCarousel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Следующий отзыв</span></button>
+  </div>
+ </div>
+</section>
+
+<section class="section section-mint" id="faq">
+ <div class="container">
+  <div class="row g-5">
+   <div class="col-lg-4"><h2>Частые вопросы</h2><p class="text-secondary">Не нашли ответ? Напишите нам через форму ниже.</p></div>
+   <div class="col-lg-8">
+    <div class="accordion" id="faqAcc">
+     <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="true" aria-controls="f1">Можно ли с собакой?</button></h3><div id="f1" class="accordion-collapse collapse show" data-bs-parent="#faqAcc"><div class="accordion-body">Да, у нас есть миска с водой, а на веранде всегда найдётся место для питомца.</div></div></div>
+     <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false" aria-controls="f2">Есть растительное молоко?</button></h3><div id="f2" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Овсяное, миндальное и кокосовое. Доплата 60 рублей к любому напитку.</div></div></div>
+     <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false" aria-controls="f3">Как помолоть зерно под мою кофеварку?</button></h3><div id="f3" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Скажите бариста, чем вы завариваете: воронка, аэропресс, гейзер или турка. Помолем бесплатно.</div></div></div>
+     <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4" aria-expanded="false" aria-controls="f4">Есть ли доставка?</button></h3><div id="f4" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Зерно и выпечку привозим курьером по Петроградскому и Адмиралтейскому районам. Заказ от 1 500 рублей, доставка бесплатна.</div></div></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="booking">
+ <div class="container">
+  <div class="row g-5">
+   <div class="col-lg-5">
+    <h2>Забронируйте стол</h2>
+    <p class="text-secondary">Оставьте заявку, и мы подтвердим бронь по телефону в течение 15 минут в рабочее время.</p>
+    <ul class="list-unstyled mt-4">
+     <li class="mb-2"><strong>Адрес:</strong> Санкт-Петербург, Большая Пушкарская, 28</li>
+     <li class="mb-2"><strong>Телефон:</strong> <a href="tel:+78125550142" class="text-reset">+7 (812) 555-01-42</a></li>
+     <li class="mb-2"><strong>Почта:</strong> <a href="mailto:hello@kashtan-zerno.example" class="text-reset">hello@kashtan-zerno.example</a></li>
+     <li><strong>Часы:</strong> ежедневно с 8:00 до 22:00</li>
+    </ul>
+   </div>
+   <div class="col-lg-7">
+    <form id="bookForm" class="row g-3 needs-validation" novalidate>
+     <div class="col-md-6"><label class="form-label" for="bName">Имя</label><input id="bName" class="form-control" required minlength="2" autocomplete="name"><div class="invalid-feedback">Введите имя, минимум 2 символа.</div></div>
+     <div class="col-md-6"><label class="form-label" for="bPhone">Телефон</label><input id="bPhone" type="tel" class="form-control" required pattern="\+?[0-9\s\-\(\)]{10,18}" placeholder="+7 (900) 000-00-00" autocomplete="tel"><div class="invalid-feedback">Введите телефон в формате +7 (900) 000-00-00.</div></div>
+     <div class="col-md-6"><label class="form-label" for="bDate">Дата</label><input id="bDate" type="date" class="form-control" required><div class="invalid-feedback">Выберите дату не раньше сегодняшней.</div></div>
+     <div class="col-md-6"><label class="form-label" for="bGuests">Гостей</label><select id="bGuests" class="form-select" required><option value="">Выберите</option><option>1-2</option><option>3-4</option><option>5-8</option><option>9-12</option></select><div class="invalid-feedback">Укажите количество гостей.</div></div>
+     <div class="col-12"><label class="form-label" for="bMsg">Пожелания</label><textarea id="bMsg" class="form-control" rows="3" placeholder="Например: стол у окна, детский стул"></textarea></div>
+     <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="bAgree" required><label class="form-check-label" for="bAgree">Согласен на обработку персональных данных</label><div class="invalid-feedback">Необходимо согласие.</div></div></div>
+     <div class="col-12"><button class="btn btn-forest btn-lg" type="submit">Отправить заявку</button></div>
+    </form>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="py-5">
+ <div class="container">
+  <div class="row g-4">
+   <div class="col-md-5"><div class="brand mb-2">Каштан и Зерно</div><p class="mb-0">Кофейня и мини-обжарка. Работаем с 2019 года.</p></div>
+   <div class="col-6 col-md-3"><h3 class="h6 text-white">Разделы</h3><ul class="list-unstyled mb-0"><li><a href="#menu">Меню</a></li><li><a href="#roastery">Обжарка</a></li><li><a href="#reviews">Отзывы</a></li><li><a href="#booking">Бронь</a></li></ul></div>
+   <div class="col-6 col-md-4"><h3 class="h6 text-white">Контакты</h3><p class="mb-0">Большая Пушкарская, 28<br>+7 (812) 555-01-42</p></div>
+  </div>
+  <hr class="border-secondary mt-4"><p class="small mb-0">&copy; 2026 ООО «Каштан и Зерно». Все права защищены.</p>
+ </div>
+</footer>
+
+<div class="toast-zone" id="toastZone" aria-live="polite"></div>
+
+<div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="orderTitle" aria-hidden="true">
+ <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <form id="orderForm" novalidate>
+   <div class="modal-header"><h2 class="modal-title h4" id="orderTitle">Заказ</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button></div>
+   <div class="modal-body">
+    <p id="orderDesc" class="text-secondary"></p>
+    <div class="row g-3">
+     <div class="col-4"><label class="form-label" for="oQty">Количество</label><input id="oQty" type="number" class="form-control" min="1" max="10" value="1" required><div class="invalid-feedback">От 1 до 10.</div></div>
+     <div class="col-8"><label class="form-label" for="oName">Имя</label><input id="oName" class="form-control" required minlength="2"><div class="invalid-feedback">Введите имя.</div></div>
+     <div class="col-12"><label class="form-label" for="oTime">Забрать через</label><select id="oTime" class="form-select"><option>15 минут</option><option>30 минут</option><option>1 час</option></select></div>
+    </div>
+    <p class="mt-3 mb-0 fw-bold">Итого: <span id="orderSum"></span></p>
+   </div>
+   <div class="modal-footer"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Отмена</button><button type="submit" class="btn btn-forest">Подтвердить заказ</button></div>
+  </form>
+ </div></div>
+</div>
+
+<div class="modal fade" id="cuppingModal" tabindex="-1" aria-labelledby="cupTitle" aria-hidden="true">
+ <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <form id="cupForm" novalidate>
+   <div class="modal-header"><h2 class="modal-title h4" id="cupTitle">Запись на каппинг</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button></div>
+   <div class="modal-body">
+    <p class="text-secondary">Ближайшая дегустация в субботу в 12:00. Длительность 90 минут, шесть чашек, 600 рублей.</p>
+    <label class="form-label" for="cName">Имя</label><input id="cName" class="form-control mb-3" required minlength="2"><div class="invalid-feedback">Введите имя.</div>
+    <label class="form-label" for="cMail">Электронная почта</label><input id="cMail" type="email" class="form-control" required><div class="invalid-feedback">Введите корректный адрес почты.</div>
+   </div>
+   <div class="modal-footer"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Отмена</button><button type="submit" class="btn btn-forest">Записаться</button></div>
+  </form>
+ </div></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+(function(){
+ var MENU={
+  coffee:{title:'Кофе',items:[['Эспрессо','Двойной, свежая обжарка дня',160],['Флэт уайт','Двойной эспрессо и бархатное молоко',280],['Фильтр-кофе','Лот недели, воронка V60',320],['Раф с лавандой','Сливки, ванильный сахар, лаванда',340],['Колд брю','Настаивается 16 часов',300]]},
+  bakery:{title:'Выпечка',items:[['Круассан с миндалём','Масляный, с франжипаном',240],['Булочка с корицей','Тёплая, с кремом на сливочном сыре',220],['Чизкейк баскский','Кусок 140 г',330],['Банановый хлеб','С грецким орехом',190]]},
+  food:{title:'Завтраки',items:[['Сырники','Три штуки, сметана, ягодное варенье',360],['Яйца бенедикт','С лососем и голландским соусом',520],['Гранола-боул','Греческий йогурт, ягоды, мёд',390],['Тост с авокадо','Ржаной хлеб, пашот, микрозелень',450]]}
+ };
+ var tabs=document.getElementById('menuTabs'),panes=document.getElementById('menuPanes'),first=true;
+ Object.keys(MENU).forEach(function(k){
+  var g=MENU[k];
+  tabs.insertAdjacentHTML('beforeend','<li class="nav-item" role="presentation"><button class="nav-link'+(first?' active':'')+'" id="t-'+k+'" data-bs-toggle="pill" data-bs-target="#p-'+k+'" type="button" role="tab" aria-controls="p-'+k+'" aria-selected="'+first+'">'+g.title+'</button></li>');
+  var rows=g.items.map(function(it,i){return '<div class="menu-item"><div><h3>'+it[0]+'</h3><small>'+it[1]+'</small></div><div class="d-flex align-items-center gap-3"><span class="price">'+it[2]+' &#8381;</span><button class="btn btn-sm btn-forest" type="button" data-order="'+k+':'+i+'">Заказать</button></div></div>'}).join('');
+  panes.insertAdjacentHTML('beforeend','<div class="tab-pane fade'+(first?' show active':'')+'" id="p-'+k+'" role="tabpanel" aria-labelledby="t-'+k+'" tabindex="0"><div class="col-lg-9">'+rows+'</div></div>');
+  first=false;
+ });
+ var oModalEl=document.getElementById('orderModal'),oModal=new bootstrap.Modal(oModalEl),cur=null;
+ var qty=document.getElementById('oQty'),sum=document.getElementById('orderSum');
+ function recalc(){var n=Math.max(1,Math.min(10,parseInt(qty.value,10)||1));sum.textContent=(cur?cur[2]*n:0)+' \u20BD'}
+ panes.addEventListener('click',function(e){
+  var b=e.target.closest('[data-order]');if(!b)return;
+  var p=b.getAttribute('data-order').split(':');cur=MENU[p[0]].items[+p[1]];
+  document.getElementById('orderTitle').textContent=cur[0];
+  document.getElementById('orderDesc').textContent=cur[1]+'. Цена за порцию: '+cur[2]+' \u20BD.';
+  qty.value=1;recalc();document.getElementById('orderForm').classList.remove('was-validated');oModal.show();
+ });
+ qty.addEventListener('input',recalc);
+ function toast(msg){
+  var z=document.getElementById('toastZone'),d=document.createElement('div');
+  d.className='alert alert-success alert-dismissible shadow fade show';d.setAttribute('role','alert');
+  d.innerHTML='<span></span><button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Закрыть"></button>';
+  d.firstChild.textContent=msg;z.appendChild(d);setTimeout(function(){bootstrap.Alert.getOrCreateInstance(d).close()},6000);
+ }
+ function wire(id,fn){
+  var f=document.getElementById(id);
+  f.addEventListener('submit',function(e){
+   e.preventDefault();e.stopPropagation();
+   if(!f.checkValidity()){f.classList.add('was-validated');return}
+   fn(f);f.reset();f.classList.remove('was-validated');
+  });
+ }
+ wire('orderForm',function(f){
+  var n=document.getElementById('oName').value.trim();
+  toast(n+', заказ принят: '+cur[0]+', '+qty.value+' шт. на сумму '+sum.textContent+'. Заберите через '+document.getElementById('oTime').value+'.');
+  oModal.hide();
+ });
+ wire('cupForm',function(){toast('Вы записаны на каппинг в субботу в 12:00. Подтверждение отправим на почту.');bootstrap.Modal.getInstance(document.getElementById('cuppingModal')).hide()});
+ wire('bookForm',function(){toast('Заявка отправлена. Мы позвоним вам для подтверждения брони в течение 15 минут.')});
+ var dt=document.getElementById('bDate'),t=new Date(),m=('0'+(t.getMonth()+1)).slice(-2),d=('0'+t.getDate()).slice(-2);
+ dt.min=t.getFullYear()+'-'+m+'-'+d;
+ var nav=document.getElementById('nav'),col=bootstrap.Collapse.getOrCreateInstance(nav,{toggle:false});
+ nav.addEventListener('click',function(e){if(e.target.closest('a')&&nav.classList.contains('show'))col.hide()});
+})();
+</script>
+</body>
+</html>
